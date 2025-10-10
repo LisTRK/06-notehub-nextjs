@@ -1,6 +1,6 @@
 import { getNoteById } from "@/lib/api";
 import { dehydrate, HydrationBoundary, QueryClient } from "@tanstack/react-query";
-import DetailsPageClient from "./DetailsPage.client";
+import NoteDetailsClient from "./NoteDetails.client";
 
 interface DetailsProps{
     params: Promise<{id:string}>
@@ -18,7 +18,7 @@ const Details = async ({ params }: DetailsProps) => {
     console.log("noteId: ", id);
     
     return <HydrationBoundary state={dehydrate(queryClient)}>
-    <DetailsPageClient />
+    <NoteDetailsClient />
     </HydrationBoundary>
 }
 export default Details;

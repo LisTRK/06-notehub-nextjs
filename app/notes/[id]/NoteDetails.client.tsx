@@ -7,7 +7,7 @@ import css from "./DetailsPageClient.module.css"
 import Link from "next/link"
 
 
-const DetailsPageClient = () => {
+const NoteDetailsClient = () => {
 
     
     const { id } = useParams<{ id: string }>()
@@ -34,4 +34,4 @@ const DetailsPageClient = () => {
   </>
 }
 
-export default DetailsPageClient;
+export default NoteDetailsClient;
