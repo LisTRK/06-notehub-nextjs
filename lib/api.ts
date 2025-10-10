@@ -8,8 +8,8 @@ interface NotesDataType {
 
 axios.defaults.baseURL = "https://notehub-public.goit.study/api";
 axios.defaults.headers.common.Accept = 'application/json';
-axios.defaults.headers.common.Authorization = `Bearer ${process.env.NEXT_PUBLIC_NOTEHUB_TOKEN}`;
-// axios.defaults.headers.common.Authorization = `Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InF3ZXJ0eUBnbWFpbC5jb20iLCJpYXQiOjE3NjAwODMwMTR9.BFtFeRWjpsLhv5scx2O2ZNZjwPd2fHDGD5r-WLKpPEo`;
+// axios.defaults.headers.common.Authorization = `Bearer ${process.env.NEXT_PUBLIC_NOTEHUB_TOKEN}`;
+axios.defaults.headers.common.Authorization = `Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im9sZWtzYW5kcmlsZW5kemVlckBnbWFpbC5jb20iLCJpYXQiOjE3NjAwOTUxMzV9.nyL__tJwingEkQcTnEVanl8CKY43zXcB4ud0wC8r6F0`;
 
 
 
