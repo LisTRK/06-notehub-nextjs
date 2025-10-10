@@ -8,7 +8,9 @@ interface NotesDataType {
 
 axios.defaults.baseURL = "https://notehub-public.goit.study/api";
 axios.defaults.headers.common.Accept = 'application/json';
-axios.defaults.headers.common.Authorization = `Bearer ${process.env.NEXT_PUBLIC_NOTEHUB_TOKEN}`;
+// axios.defaults.headers.common.Authorization = `Bearer ${process.env.NEXT_PUBLIC_NOTEHUB_TOKEN}`;
+axios.defaults.headers.common.Authorization = `Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InF3ZXJ0eUBnbWFpbC5jb20iLCJpYXQiOjE3NjAwODMwMTR9.BFtFeRWjpsLhv5scx2O2ZNZjwPd2fHDGD5r-WLKpPEo`;
+
 
 
 export const fetchNotes = async (title?: string, page?: number): Promise<NotesDataType> => { 
