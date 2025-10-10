@@ -25,23 +25,6 @@ const NotesClient = () => {
   );
 
   
-
-//   interface getTodoPromise{
-//     notes: Note[],
-//     totalPages:number,
-//   }
-  
-//   const getTodo = async (query: string, page: number): Promise<getTodoPromise> => {
-//     try {
-//       const fetchTodo = await fetchNotes(query, page);
-//       return fetchTodo;
-//     } catch (error) {
-//       console.log(error);
-//       throw error;
-//     }
-    
-//   };
-  
   const {
     data,
     isSuccess,
@@ -62,9 +45,8 @@ const NotesClient = () => {
       <header className={css.toolbar}>
 		{/* Компонент SearchBox */}
               <SearchBox
-                  
-          value={query}
-          onSearch={queryDebounced} />
+                value={query}
+                onSearch={queryDebounced} />
         
 		{/* Пагінація */}
         {isSuccess && data.totalPages > 1 &&
@@ -72,11 +54,10 @@ const NotesClient = () => {
             page={page}
             totalPages={data?.totalPages??1}
           setPage={setPage}
-          />}
-        
+                  />}
+              
         {/* Кнопка створення нотатки */}
         <button onClick={handleOpenModal}  className={css.button}>Create note +</button>
-      
       </header>
       
       

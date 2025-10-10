@@ -2,7 +2,7 @@
 import Header from "@/components/Header/Header";
 import "./globals.css";
 import Footer from "@/components/Footer/Footer";
-import TanstackProvider from "@/components/TanstackProvider/TanstackProvider";
+import TanStackProvider from "@/components/TanStackProvider/TanStackProvider";
 
 
 export default function RootLayout({children}: Readonly<{ children: React.ReactNode }>)
@@ -11,11 +11,11 @@ export default function RootLayout({children}: Readonly<{ children: React.ReactN
   return (
     <html lang="en">
       <body className="body">
-        <TanstackProvider>
+        <TanStackProvider>
         <Header />
           {children}
         <Footer/>
-        </TanstackProvider>
+        </TanStackProvider>
       </body>
       </html>
   );
