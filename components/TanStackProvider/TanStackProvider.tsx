@@ -15,5 +15,4 @@ const TanstackProvider = ({children}: TanstackProviderProps) => {
        <ReactQueryDevtools initialIsOpen={false}/>
     </QueryClientProvider>
 }
-app/notes/[id]/NoteDetails.client.tsx
 export default TanstackProvider;
