@@ -12,7 +12,6 @@ const NotesPage = async () => {
     queryKey: ["notes"],
     queryFn: () => fetchNotes(),
   });
-  // console.log("NotesPage: ", notes);
   
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
