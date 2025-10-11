@@ -12,11 +12,11 @@ axios.defaults.headers.common.Authorization = `Bearer ${process.env.NEXT_PUBLIC_
 
 
 
-export const fetchNotes = async (title?: string, page?: number): Promise<NotesDataType> => { 
+export const fetchNotes = async (search?: string, page?: number): Promise<NotesDataType> => { 
  
 const options = {
     params: {
-        ...(title !== "" && { search: title }),
+        ...(search !== "" && { search: search }),
         ...(page && {page: page}),
         perPage: 10,
     }
