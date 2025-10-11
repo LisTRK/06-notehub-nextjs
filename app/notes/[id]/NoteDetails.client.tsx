@@ -12,15 +12,21 @@ const NoteDetailsClient = () => {
     
     const { id } = useParams<{ id: string }>()
     
-    const { data, isLoading, isError } = useQuery({
+    const { data, isLoading, error } = useQuery({
         queryKey: ["note", id],
         queryFn: () => getNoteById(id),
         refetchOnMount: false,
     })
-    console.log("data->: ", data);
+  console.log("data->: ", data);
+  if (isLoading) return <p>Loading, please wait...</p>
+
+  if(error || !data) return <p>Could not fetch the list of notes. {error?.message}</p>
+  
+  
     
   return <>
     {data && <div className={css.container}>
+      
     <Link href="/notes" className={css.button}>← Back to Notes</Link>
      
 	<div className={css.item}>
