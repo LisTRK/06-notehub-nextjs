@@ -12,7 +12,7 @@ const NoteDetailsClient = () => {
     
     const { id } = useParams<{ id: string }>()
     
-    const { data } = useQuery({
+    const { data, isLoading, isError } = useQuery({
         queryKey: ["note", id],
         queryFn: () => getNoteById(id),
         refetchOnMount: false,

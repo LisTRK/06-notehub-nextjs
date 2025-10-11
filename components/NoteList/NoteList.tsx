@@ -28,11 +28,11 @@ const NoteList = ({ notes }: NoteListProps) => {
       <li className={css.listItem} key={note.id}>
                 <h2 className={css.title}>{note.title}</h2>
                 <p className={css.content}>{note.content}</p>
-                <p className={css.date}>{new Date(note.createdAt).toLocaleDateString()}</p>
+                {/* <p className={css.date}>{new Date(note.createdAt).toLocaleDateString()}</p> */}
         <div className={css.footer}>
                <span className={css.tag}>{note.tag}</span>
         </div>
-        <Link href={`notes/${note.id}`}>
+        <Link href={`/notes/${note.id}`}>
              View details
         </Link>
         <button className={css.button} onClick={() =>
